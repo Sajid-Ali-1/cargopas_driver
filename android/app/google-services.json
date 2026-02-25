@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "354521723284",
+    "project_id": "cargopas-455c6",
+    "storage_bucket": "cargopas-455c6.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:354521723284:android:c2dc7f11500721e6fc1f81",
+        "android_client_info": {
+          "package_name": "com.cargopas.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9HmMXzvd6kJ1kyRy6omCPoahJ5kB83Wk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:354521723284:android:a33b74980952697cfc1f81",
+        "android_client_info": {
+          "package_name": "com.cargopas.driver.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9HmMXzvd6kJ1kyRy6omCPoahJ5kB83Wk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
